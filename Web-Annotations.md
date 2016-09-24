@@ -28,7 +28,7 @@ Resources can also be annotated partly.
 
 All JSON keys can be found [here](https://www.w3.org/TR/annotation-model/#index-of-json-keys).
 
-# WEB ANNOTATION TOOLS
+## WEB ANNOTATION TOOLS
 
 Annotations are useful in order to support a number of documents. They can be used to make private, public, or shared existing Web pages.
  
