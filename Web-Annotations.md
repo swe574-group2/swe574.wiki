@@ -107,12 +107,12 @@ MyStickies is a remarkable tool which allows you to place little yellow squares 
 
 ## Web Annotation Use Cases
 
-### Bookmarking Current Reading Position
-### Highlighting a Span of Text
-### Commenting on a Span of Text
-### Comment on Publication Title
-### Tagging a Publication
-### Moves an annotation between reading systems
+* Bookmarking Current Reading Position
+* Highlighting a Span of Text
+* Commenting on a Span of Text
+* Comment on Publication Title
+* Tagging a Publication
+* Moves an annotation between reading systems
 
 
 
