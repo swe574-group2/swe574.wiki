@@ -105,8 +105,14 @@ Notable lets you take any interface screenshot, sketch or wireframe and exchange
 MyStickies is a remarkable tool which allows you to place little yellow squares of digital paper anywhere and everywhere you feel like in the whole wide web. Apart from that, it also offers you a powerful interface to browse, search, sort, and edit an unlimited number of notes using this tool. It lets you to have a wonderful time with your sticky notes from any computer that has internet access.
 
 
+## Web Annotation Use Cases
 
-
+### Bookmarking Current Reading Position
+### Highlighting a Span of Text
+### Commenting on a Span of Text
+### Comment on Publication Title
+### Tagging a Publication
+### Moves an annotation between reading systems
 
 
 
