@@ -7,9 +7,9 @@ According to data model of candidate recommendation in W3C, an Annotation is com
 
 ![](http://i.imgur.com/6J8oXX2.png)
 
-This model standardizes a JSON-LD format for annotations that are to be consumed throughout different hardwares and softwares. Each resource used in annotations is identified by an IRI, and it thus supports unicode characters as well. The complete specification for the annotation protocol can be found on [W3C Candidate Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/).
+This model standardizes a [JSON-LD](https://www.w3.org/TR/json-ld/) format for annotations that are to be consumed throughout different hardwares and softwares. Each resource used in annotations is identified by an IRI, and it thus supports unicode characters as well. The complete specification for the annotation protocol can be found on [W3C Candidate Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/).
 
-A basic annotation looks like:
+A basic annotation in form of JSON-LD looks like:
 
 ![](http://i.imgur.com/h9oG362.png)
 
