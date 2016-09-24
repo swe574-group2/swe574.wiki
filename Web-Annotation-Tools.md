@@ -33,5 +33,13 @@ Bounce is a lightweight application for giving quick feedback on a web page. You
 ## 8) Genius (http://genius.com/web-annotator)
 
 
+## 9) Page Seeder (http://genius.com/web-annotator)
+The PageSeeder Server is written in Java so that it can be installed on Windows and UNIX servers.
+Online Review which can be done using a standard web browser or a full version of Acrobat 5 for PDF documents. No other plug-ins are required.Offline Review which can be done using email submission of comments or Acrobat 5 offline annotations. Internet or Intranet networks which can be used with the PageSeeder Server as it uses standard HTTP and SMTP for all communications.
+
+
+## 10) A.nnotate (http://a.nnotate.com/)
+A.nnotate is used online by thousands of individuals and groups who need to store or share comments on documents, web pages or images. Standalone servers are in use in universities, SMEs, blue chip companies and the public sector.
+
 
 
