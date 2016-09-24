@@ -13,6 +13,7 @@ A basic annotation in form of JSON-LD looks like:
 
 ![](http://i.imgur.com/h9oG362.png)
 
+
 ## Annotation Types
 While a basic annotation can have a webpage or text as its content (body), it is also possible to only include a specific resource from a web page as the body, an mp3 file for instance.
 
@@ -24,3 +25,5 @@ Resources can also be annotated partly.
 * Similarly, specifying characters of a longer text, we can extract a part of it to annotate.
 
 [W3C Candidate Web Annotation Vocabulary](https://www.w3.org/TR/2016/CR-annotation-vocab-20160906/) shows how to serialize JSON-LD in order to create different annotation types.
+
+All JSON keys can be found [here](https://www.w3.org/TR/annotation-model/#index-of-json-keys).
