@@ -57,4 +57,23 @@ The title of this tool says it all; Draw Here lets you draw on top of any web pa
 ### 15) FloatNotes (http://www.floatnotes.org/FloatNotes.html)
 This Firefox Add-on lets you add notes, comments, links and images to web pages. You can also apply basic formatting to your notes with "Markdown syntax." If the notes get in the way, you can minimize them. A small FloatNotes indicator lets you know how many notes are below or above the current view of the page. You can then jump directly to any note on the page. Another great feature is that you can specify whether you want a note to appear on just one page of a site or all of the subpages as well.
 
-### 16) 
+### 16) Google Sidewiki (https://developers.google.com/sidewiki/)
+Most of you might have heard of or familiar with Google Sidewiki. Actually this is a browser tool which is available on the Google Toolbar for Firefox and IE, and as an extension in Chrome and which lets you add comments and read other user comments about any web page. One of the remarkable features of this tool is that with the help of this tool you can share your entries directly on Blogger, Facebook, Twitter and your Google Profile. Apart from that, you can also see how many comments are on a page by a small badge that appears on the tool’s icon.
+
+### 17) IComment 
+With the help of this amazing tool, one can access valuable web comments, post their comments to any webpage, share their opinions and experiences, chat & socialize as well as make friends, send them private comments and much more than that. One of the advantageous parts of this tool is that with the help of this tool you can win prizes. One can win Amazon gift card of worth $25 for posting every 10 comments. It is quite easy to post public as well as private comments on the web page and see what others are saying.
+
+### 18) Internote
+Internote is a simple but great Firefox add-on which is quite helpful for adding notes to any web page. It allows web developers or designers to create useful and private notes on web pages and also allows customizing the web pages note with background and text. 
+
+### 19) Notable (http://www.notableapp.com/)
+Notable lets you take any interface screenshot, sketch or wireframe and exchange notes on specific details with your team. You can quickly reply or suggest a better idea. Our goal is to help you arrive at the best solution in the shortest amount of time.
+
+
+### 20) MyStickies (https://www.mystickies.com/)
+MyStickies is a remarkable tool which allows you to place little yellow squares of digital paper anywhere and everywhere you feel like in the whole wide web. Apart from that, it also offers you a powerful interface to browse, search, sort, and edit an unlimited number of notes using this tool. It lets you to have a wonderful time with your sticky notes from any computer that has internet access.
+
+
+
+
+
