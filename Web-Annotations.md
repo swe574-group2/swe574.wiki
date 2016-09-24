@@ -5,9 +5,6 @@ Web annotations provide a way to add information about resource such as a web pa
 
 According to data model of candidate recommendation in W3C, an Annotation is composed of two main parts: Body and Target. Utilising these parts, various types of annotations can be created. (See [W3C Candidate Web Annotation Model](https://www.w3.org/TR/annotation-model/))
 
-![Annotation Structure](https://github.com/swe574-group2/swe574/blob/master/intro_model.png)
-A typical annotation 
-
 This model standardizes a JSON-LD format for annotations that are to be consumed throughout different hardwares and softwares. Each resource used in annotations is identified by an IRI, and it thus supports unicode characters as well. The complete specification for the annotation protocol can be found on [W3C Candidate Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/).
 
 ## Annotation Types
