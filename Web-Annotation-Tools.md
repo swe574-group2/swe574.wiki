@@ -31,7 +31,7 @@ MarkUp lets you express your thoughts and ideas quickly and easily on any webpag
 Bounce is a lightweight application for giving quick feedback on a web page. You enter the URL you want to annotate, add your notes, and then share your feedback with anyone you want. It's free for everyone, has no logins or accounts, has no limit on who you share your feedback with and doesn't require any software to be installed.
 
 ### 8) Genius (http://genius.com/web-annotator)
-
+Genius breaks down text with line-by-line annotations, added and edited by anyone in the world. Genius layers answers to questions like these over the text itself, enabling you to answer them as you read. Whenever you’re confused by or interested in a passage, you can click it to read an annotation that explains in plain language what you’re reading and why it’s important.
 
 ### 9) Page Seeder (http://genius.com/web-annotator)
 The PageSeeder Server is written in Java so that it can be installed on Windows and UNIX servers.
