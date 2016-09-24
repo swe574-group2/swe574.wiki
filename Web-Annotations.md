@@ -8,6 +8,7 @@ According to data model of candidate recommendation in W3C, an Annotation is com
 ![](http://i.imgur.com/6J8oXX2.png)
 
 This model standardizes a JSON-LD format for annotations that are to be consumed throughout different hardwares and softwares. Each resource used in annotations is identified by an IRI, and it thus supports unicode characters as well. The complete specification for the annotation protocol can be found on [W3C Candidate Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/).
+
 `{
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno41",
@@ -90,6 +91,7 @@ This model standardizes a JSON-LD format for annotations that are to be consumed
     }
   }
 }`
+
 
 ## Annotation Types
 While a basic annotation can have a webpage or text as its content (body), it is also possible to only include a specific resource from a web page as the body, an mp3 file for instance.
