@@ -28,8 +28,7 @@ Resources can also be annotated partly.
 
 All JSON keys can be found [here](https://www.w3.org/TR/annotation-model/#index-of-json-keys).
 
-## WEB ANNOTATION TOOLS
-
+## Web Annotation Tools
 Annotations are useful in order to support a number of documents. They can be used to make private, public, or shared existing Web pages.
  
 Taking notes is one of improving your retention of information. Not only does the act of taking notes better embed the information in your brain, but reviewing those annotations later can be helpful in a number of ways. 
