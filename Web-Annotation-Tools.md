@@ -1,0 +1,1 @@
+Annotations are useful in order to support a number of documents. They can be used to make private, public, or shared existing Web pages.
