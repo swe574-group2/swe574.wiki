@@ -42,4 +42,7 @@ Online Review which can be done using a standard web browser or a full version o
 A.nnotate is used online by thousands of individuals and groups who need to store or share comments on documents, web pages or images. Standalone servers are in use in universities, SMEs, blue chip companies and the public sector.
 
 
+## 11) Awesome Highlighter (https://addons.mozilla.org/en-US/firefox/addon/awesome-highlighter/)
+ith this tool you can highlight text on any web page and then get a short URL for your highlighted text, so that you can share it with others. You can also copy the selected text to the clipboard, email it or share it on Twitter, Delicious, Facebook or WordPress. When it comes to highlighting, there is a 2000 character limit per each selection. You can also add text notes to web pages. There are three ways to activate awesome highlighter: by entering the URL into the official website, using the bookmarklet, or using the Firefox Add-on.
 
+## 12) Blerp 
