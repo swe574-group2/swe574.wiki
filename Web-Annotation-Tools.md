@@ -30,6 +30,8 @@ MarkUp lets you express your thoughts and ideas quickly and easily on any webpag
 ## 7) Bounce App (http://www.bounceapp.com/)
 Bounce is a lightweight application for giving quick feedback on a web page. You enter the URL you want to annotate, add your notes, and then share your feedback with anyone you want. It's free for everyone, has no logins or accounts, has no limit on who you share your feedback with and doesn't require any software to be installed.
 
+## 8) Genius (http://genius.com/web-annotator)
+
 
 
 
