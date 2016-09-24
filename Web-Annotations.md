@@ -113,6 +113,7 @@ MyStickies is a remarkable tool which allows you to place little yellow squares 
 * Comment on Publication Title
 * Tagging a Publication
 * Moves an annotation between reading systems
+* Annotation metadata
 
 
 
