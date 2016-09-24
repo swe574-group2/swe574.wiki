@@ -23,3 +23,13 @@ Another annotator focused on collaboration, Annotary bills itself as a social bo
 
 ## 5) Evernote (https://evernote.com/)
 You can do just about everything with Evernote — so it should be no surprise that it’s good for web annotation too. If you’re using the Web Clipper, you can use it to take a screenshot, and you’ll automatically be presented with a number of annotation tools.
+
+## 6) Markup.io (http://markup.io/)
+MarkUp lets you express your thoughts and ideas quickly and easily on any webpage. Because it's browser based, it doesn't require any download or installation. You can just drag the Get MarkUp icon into your bookmarks or favorites bar. When you visit a website, just click the MarkUp bookmarklet to load the toolbar, so you can begin annotation.
+
+## 7) Bounce App (http://www.bounceapp.com/)
+Bounce is a lightweight application for giving quick feedback on a web page. You enter the URL you want to annotate, add your notes, and then share your feedback with anyone you want. It's free for everyone, has no logins or accounts, has no limit on who you share your feedback with and doesn't require any software to be installed.
+
+
+
+
