@@ -25,39 +25,39 @@ We're using [MoSCoW](https://en.wikipedia.org/wiki/MoSCoW_method) to describe ou
 
 ###1.1 Sign – In 
 
-* The User shall enter and choose his ID and provide his password to begin using a system (MH)
-* The user could use his/her Facebook/Twitter/Google ID to sign-up. (CH)
+1.1.1 The User shall enter and choose his ID and provide his password to begin using a system (MH)
+1.1.2  The user could use his/her Facebook/Twitter/Google ID to sign-up. (CH)
 
 ###1.2 Sign – Up 
 
-* The User can sign-up by entering e-mail, Name, Surname, and selecting a user-id and password for her/hisself. (MH)
-* There should be two types of users, a regular user and an administrator. (SH)
+1.2.1 The User can sign-up by entering e-mail, Name, Surname, and selecting a user-id and password for her/hisself. (MH)
+1.2.1 There should be two types of users, a regular user and an administrator. (SH)
 
 ###1.3 Edit – Profile 
 
-* The User can edit her profile information except user-id after she log-in the system. 
+1.3.1 The User can edit her profile information except user-id after she log-in the system. 
 
 ##2. Annotation
 
 ###2.1 Add Annotation
 
-* User can select text or img on the page and add annotation for the selected item. Annotation can contain text or image and can be public or private (MH)
-* User can add annotation by styling the target object. For example user can add annotation by highlighting or coloring the target object. (MH)
-* User shall annotate pdf, video. (WH)
-* User can annotate any other annotation. (SH)
+2.1.1 User can select text or img on the page and add annotation for the selected item. Annotation can contain text or image and can be public or private (MH)
+2.1.2 User can add annotation by styling the target object. For example user can add annotation by highlighting or coloring the target object. (MH)
+2.1.3 User shall annotate pdf, video. (WH)
+2.1.4 User can annotate any other annotation. (SH)
 
-###Manage Annotation
+###2.2 Manage Annotation
 
-* User can delete annotation which she has created. User can not delete annotations created by another user. (MH)
-* User can edit annotation which she has created. User can not edit annotations created by another user. (MH)
-* An administrator shall delete any annotation, whenever he/she feels the annotation is inappropriate (SH)
-* User can close any annotation while it's above the target area.
+2.2.1 User can delete annotation which she has created. User can not delete annotations created by another user. (MH)
+2.2.2 User can edit annotation which she has created. User can not edit annotations created by another user. (MH)
+2.2.3 An administrator shall delete any annotation, whenever he/she feels the annotation is inappropriate (SH)
+2.2.4 User can close any annotation while it's above the target area.
 
-###Inquiry Annotation
+###2.3 Inquiry Annotation
 
-* User can see public annotations and private annotations which have been created by the user in the list.  When user select the annotation from the list annotation should be shown above the target area. (MH)
-* User can hide the annoations on the page. (MH)
-* The annotated web pages' content may be changed, the tool shall take into account the current version of the web page. The tool returns a message that says "source might have changed" (SH)
+2.3.1 User can see public annotations and private annotations which have been created by the user in the list.  When user select the annotation from the list annotation should be shown above the target area. (MH)
+2.3.2 User can hide the annoations on the page. (MH)
+2.3.3 The annotated web pages' content may be changed, the tool shall take into account the current version of the web page. The tool returns a message that says "source might have changed" (SH)
 
 ## Requirements by  MoSCow  Priority: 
 
