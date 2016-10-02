@@ -1,8 +1,8 @@
 #Contents
 1. [Introduction](#introduction)
 2. [Definitions](#definitions) 
-3. [Requirements by Functionality](#requirements by functionality) 
-4. [Requirements by MoSCow Priority](#Requirements by Priority) 
+3. [Requirements by Functionality](#requirements-by-functionality) 
+4. [Requirements by MoSCow Priority](#requirements-by-moscow-priority) 
 
 ## Introduction: 
 
@@ -59,7 +59,7 @@ We're using [MoSCoW](https://en.wikipedia.org/wiki/MoSCoW_method) to describe ou
 2.3.2 User can hide the annoations on the page. (MH)
 2.3.3 The annotated web pages' content may be changed, the tool shall take into account the current version of the web page. The tool returns a message that says "source might have changed" (SH)
 
-## Requirements by  MoSCow  Priority: 
+## Requirements by MoSCow Priority: 
 
 
 ###  Must Have Requirements
