@@ -1,7 +1,7 @@
 #Contents
 1. [Introduction](#introduction)
 2. [Definitions](#definitions) 
-3. [Requirements by Functionality](#Requirements by Functionality) 
+3. [Requirements by Functionality](#requirements by functionality) 
 4. [Requirements by MoSCow Priority](#Requirements by Priority) 
 
 ## Introduction: 
