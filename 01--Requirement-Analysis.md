@@ -2,7 +2,7 @@
 1. [Introduction](#introduction)
 2. [Definitions](#definitions) 
 3. [Requirements by Functionality](#Requirements by Functionality) 
-4. [Requirements by Priority](#Requirements by Priority) 
+4. [Requirements by MoSCow Priority](#Requirements by Priority) 
 
 ## Introduction: 
 
@@ -59,7 +59,7 @@ We're using [MoSCoW](https://en.wikipedia.org/wiki/MoSCoW_method) to describe ou
 * User can hide the annoations on the page. (MH)
 * The annotated web pages' content may be changed, the tool shall take into account the current version of the web page. The tool returns a message that says "source might have changed" (SH)
 
-## Requirements by Priority: 
+## Requirements by  MoSCow  Priority: 
 
 
 ### Must Have Requirements
