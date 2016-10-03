@@ -7,6 +7,8 @@ We will adhere to the standards described by The World Wide Consortium (W3C); ad
 
 The requirements of our project can be found on our [Requirement Analysis](https://github.com/swe574-group2/swe574/wiki/01.--Requirement-Analysis) page.
 
+The mockups of our project can be found on our [System Mockups](https://github.com/swe574-group2/swe574/wiki/03.-System-Mockups) page.
+
 The content we use and the analyses rely on [these references](https://github.com/swe574-group2/swe574/wiki/03.-References).
 
 
