@@ -13,6 +13,6 @@ The UML Design Diagrams also can be found on our [UML Design Diagrams](https://g
 
 The content we use and the analyses rely on [these references](https://github.com/swe574-group2/swe574/wiki/03.-References).
 
-
+We will be updating our project progress on our [meeting notes](https://github.com/swe574-group2/swe574/wiki/Meeting-Notes) page weekly.
 
 
