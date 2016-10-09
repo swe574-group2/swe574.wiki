@@ -25,17 +25,19 @@ This document contains our weekly meeting notes related to our discussions, to-d
 **Meeting Place:** Bogazici University, North Campus
 
 **Participants:** 
-                  Arda OFLUOGLU
+                  
+                  
+Arda OFLUOGLU
  
-                  Okan MENEVSEOGLU
+Okan MENEVSEOGLU
 
-                  Şenol KANCA
+Şenol KANCA
 
-                  Şeyda KARADAĞ
+Şeyda KARADAĞ
 
-                  Taner YİĞİT
+Taner YİĞİT
 
-                  Tolga CANER
+Tolga CANER
                
                
 
