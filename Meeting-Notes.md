@@ -14,7 +14,7 @@ This document contains our weekly meeting notes related to our discussions, to-d
 1. All meeting notes and lecture notes should be written github.
 
 ### Tasks for next week
-1. The sequence diagram for "view/create/delete annotation" function will be drawn.
+1. The sequence diagram for "view/create/delete annotation" functions will be drawn.
 2. The requirementd will be updated based on the resolutions of the last course on October 3th.
 3. Meeting notes will be written.
 
