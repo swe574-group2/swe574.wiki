@@ -1,7 +1,39 @@
+## Week 4 (10 Oct - 16 Oct)
 
+**Meeting Date:** 09/10/2016
+
+**Meeting Time:** 14:00 - 19:00
+
+**Meeting Place:** Boğazici University, North Campus
+
+**Participants:** 
+                  
+                  
+Arda OFLUOĞLU
+ 
+Okan MENEVŞEOĞLU
+
+Şenol KANCA
+
+Şeyda KARADAĞ
+
+Taner YİĞİT
+
+Tolga CANER
+
+**COMPLETED TASKS DURING MEETING**
+
+1. The requirements have been revised based on the lecture notes.
+2. The sequence diagrams of "create annotation" and "view annotation" were drawn and uploaded to git hub.
+3. The project plan was created.
+4. Use case diagram was updated.
+5. The personal log files were uploaded to git hub.
+6. The technologies that will be used for this project were decided.
 This document contains our weekly meeting notes related to our discussions, to-do's, and resolutions. We will be updating it weekly by adding new week entries to it.
 
-##Week 3 (3 Oct - 9 Oct)
+***
+
+## Week 3 (3 Oct - 9 Oct)
 
 ### Lecture Notes 
 1. All requirements should be grouped by functions. Each group should include the related requirements.
@@ -17,37 +49,3 @@ This document contains our weekly meeting notes related to our discussions, to-d
 1. The sequence diagram for "view/create annotation" functions will be drawn.
 2. The requirements will be updated based on the resolutions of the last course on October 3th.
 3. Meeting notes will be written.
-
-##Week 4 (10 Oct - 16 Oct)
-
-**Meeting Date:** 09/10/2016
-
-**Meeting Place:** Bogazici University, North Campus
-
-**Participants:** 
-                  
-                  
-Arda OFLUOGLU
- 
-Okan MENEVSEOGLU
-
-Şenol KANCA
-
-Şeyda KARADAĞ
-
-Taner YİĞİT
-
-Tolga CANER
-
-COMPLETED TASKS DURING MEETING
-
-1. The requirements have been revised based on the lecture notes.
-2. The sequence diagrams of "create annotation" and "view annotation" were drawn and uploaded to git hub.
-3. The project plan was created.
-4. Use case diagram was updated.
-5. The personal log files were uploaded to git hub.
-6. The technologies that will be used for this project were decided.
-
-               
-               
-
