@@ -1,23 +1,33 @@
-#Meeting Notes
+
 This document contains our weekly meeting notes related to our discussions, to-do's, and resolutions. We will be updating it weekly by adding new week entries to it.
 
 ##Week 3 (3 Oct - 9 Oct)
 
 ### Lecture Notes 
-1. All requirements should be groupd by functions. Each group should include the related requirements.
-1. There is no need to enumarate the main titles of the requirements but the sub categories should be enumareted
+1. All requirements should be grouped by functions. Each group should include the related requirements.
+1. There is no need to enumerate the main titles of the requirements but the sub categories should be enumerated
 1. The requirements should cover the customers' all requirements.(completeness of the requirements)
 1. There should be no conflict between the requirements.(consistency of the requirements)
 1. The requirements should be written in details.
 1. In the use case diagram, the admin can do more operations than a normal user. The team must fix the diagram.
 1. Each team member should have a personal log file. The file should show how much time planned to spend for a specific task and how much time spent in practice.
-1. All meeting notes and lecture notes should be written github.
+1. All meeting notes and lecture notes should be written in GitHub.
 
 ### Tasks for next week
 1. The sequence diagram for "view/create annotation" functions will be drawn.
-2. The requirementd will be updated based on the resolutions of the last course on October 3th.
+2. The requirements will be updated based on the resolutions of the last course on October 3th.
 3. Meeting notes will be written.
 
 ##Week 4 (10 Oct - 16 Oct)
-1. Note 1
-1. Note 2
+
+Meeting Date: 09/10/2016
+Meeting Place: Bogazici University, North Campus
+Participants:  Arda OFLUOGLU
+               Okan MENEVSEOGLU
+               Şenol KANCA
+               Şeyda KARADAĞ
+               Taner YİĞİT
+               Tolga CANER
+               
+               
+
