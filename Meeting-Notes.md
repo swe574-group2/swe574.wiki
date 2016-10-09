@@ -20,14 +20,21 @@ This document contains our weekly meeting notes related to our discussions, to-d
 
 ##Week 4 (10 Oct - 16 Oct)
 
-Meeting Date: 09/10/2016
-Meeting Place: Bogazici University, North Campus
-Participants:  Arda OFLUOGLU
-               Okan MENEVSEOGLU
-               Şenol KANCA
-               Şeyda KARADAĞ
-               Taner YİĞİT
-               Tolga CANER
+**Meeting Date:** 09/10/2016
+
+**Meeting Place:** Bogazici University, North Campus
+
+**Participants:**  Arda OFLUOGLU
+ 
+                  Okan MENEVSEOGLU
+
+                  Şenol KANCA
+
+                  Şeyda KARADAĞ
+
+                  Taner YİĞİT
+
+                  Tolga CANER
                
                
 
