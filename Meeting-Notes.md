@@ -9,7 +9,14 @@ This document contains our weekly meeting notes related to our discussions, to-d
 1. The requirements should cover the customers' all requirements.(completeness of the requirements)
 1. There should be no conflict between the requirements.(consistency of the requirements)
 1. The requirements should be written in details.
-1. 
+1. In the use case diagram, the admin can do more operations than a normal user. The team must fix the diagram.
+1. Each team member should have a personal log file. The file should show how much time planned to spend for a specific task and how much time spent in practice.
+1. All meeting notes and lecture notes should be written github.
+
+### Tasks for next week
+1. The sequence diagram for "view/create/delete annotation" function will be drawn.
+2. The requirementd will be updated based on the resolutions of the last course on October 3th.
+3. Meeting notes will be written.
 
 ##Week 4 (10 Oct - 16 Oct)
 1. Note 1
