@@ -24,7 +24,8 @@ This document contains our weekly meeting notes related to our discussions, to-d
 
 **Meeting Place:** Bogazici University, North Campus
 
-**Participants:**  Arda OFLUOGLU
+**Participants:** 
+                  Arda OFLUOGLU
  
                   Okan MENEVSEOGLU
 
