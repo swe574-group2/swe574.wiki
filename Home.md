@@ -11,6 +11,8 @@ The mockups of our project can be found on our [System Mockups](https://github.c
 
 The UML Design Diagrams also can be found on our [UML Design Diagrams](https://github.com/swe574-group2/swe574/wiki/04.-UML-Design-Diagrams) page.
 
+The project plan can be found on our [Project Plan](https://github.com/swe574-group2/swe574/wiki/05.-Project-Plan) page.
+
 The content we use and the analyses rely on [these references](https://github.com/swe574-group2/swe574/wiki/03.-References).
 
 We will be updating our project progress on our [meeting notes](https://github.com/swe574-group2/swe574/wiki/Meeting-Notes) page weekly.
