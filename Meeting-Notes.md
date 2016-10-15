@@ -9,7 +9,39 @@
 
 1. There should be design details (target, body etc.) in the sequence diagrams. "Choosing target", "create body", "to show the targets as image" should be shown in the sequence diagrams.
 
+### Meeting Notes 
+**Meeting Date:** 15/10/2016
 
+**Meeting Time:** 14:00 - 19:00
+
+**Meeting Place:** Boğazici University, North Campus
+
+**Participants:** 
+                  
+                  
+Arda OFLUOĞLU
+ 
+Okan MENEVŞEOĞLU
+
+Şenol KANCA
+
+Şeyda KARADAĞ
+
+Taner YİĞİT
+
+Tolga CANER
+
+**COMPLETED TASKS DURING MEETING**
+
+1. "Create annotation" and "view annotation" diagrams were updated based on the lecture on October 10th.
+
+2.  Class diagram and activity diagram were drawn.
+
+3. The implementation phase was started.
+
+4.Lecture notes and meeting notes were added.
+
+***
 
 ## Week 4 (10 Oct - 16 Oct)
 
