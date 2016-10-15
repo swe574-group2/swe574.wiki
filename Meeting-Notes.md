@@ -1,3 +1,16 @@
+## Week 5 (17 Oct - 23 Oct)
+
+### Lecture Notes 
+1. There should be "filtering" in the requirements. For instance, if a user wants to see only question annotations, the user should be able to see.
+
+1. Filtering can be multidirectional, such as motivation, date, user.
+
+1. As database technologies, [Pouch.db](https://pouchdb.com/guides/) or [couch.db](http://couchdb.apache.org/) can be used for the project. 
+
+1. There should be 
+
+
+
 ## Week 4 (10 Oct - 16 Oct)
 
 **Meeting Date:** 09/10/2016
@@ -37,8 +50,12 @@ This document contains our weekly meeting notes related to our discussions, to-d
 1. The sequence diagram for "view/create annotation" will be updated.
 2. Class Diagram and Activity Diagram will be drawn.
 3. Project plan will be updated.
-   3.1 Set up pf the technologies should be shown as an separate item in the plan.
+
+
+   3.1 Set up of the technologies should be shown as an separate item in the plan.
+
    3.2 Assignments of the tasks should be shown in the plan.
+
 4. The implementation phase is going to started next week.
 
 ## Week 3 (3 Oct - 9 Oct)
