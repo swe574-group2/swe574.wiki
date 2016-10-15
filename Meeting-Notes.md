@@ -39,7 +39,7 @@ Tolga CANER
 
 3. The implementation phase was started.
 
-4.Lecture notes and meeting notes were added.
+4. Lecture notes and meeting notes were added.
 
 ***
 
