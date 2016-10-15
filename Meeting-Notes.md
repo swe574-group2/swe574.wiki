@@ -3,7 +3,7 @@
 ### Lecture Notes 
 1. There should be "filtering" in the requirements. For instance, if a user wants to see only question annotations, the user should be able to see.
 
-1. Filtering can be multidirectional, such as motivation, date, user.
+1. Filtering can be multi directional, such as filtering by motivation, date, user.
 
 1. As database technologies, [Pouch.db](https://pouchdb.com/guides/) or [couch.db](http://couchdb.apache.org/) can be used for the project. 
 
