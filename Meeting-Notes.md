@@ -33,6 +33,14 @@ This document contains our weekly meeting notes related to our discussions, to-d
 
 ***
 
+### Tasks for next week
+1. The sequence diagram for "view/create annotation" will be updated.
+2. Class Diagram and Activity Diagram will be drawn.
+3. Project plan will be updated.
+   3.1 Set up pf the technologies should be shown as an separate item in the plan.
+   3.2 Assignments of the tasks should be shown in the plan.
+4. The implementation phase is going to started next week.
+
 ## Week 3 (3 Oct - 9 Oct)
 
 ### Lecture Notes 
