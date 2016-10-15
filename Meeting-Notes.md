@@ -33,9 +33,9 @@ Tolga CANER
 
 **COMPLETED TASKS DURING MEETING**
 
-1. "Create annotation" and "view annotation" diagrams were updated based on the lecture on October 10th.
+1. "Create annotation" and "view annotation" sequence diagrams were updated based on the lecture on October 10th.
 
-2.  Class diagram and activity diagram were drawn.
+2. Class diagram and activity diagram were drawn.
 
 3. The implementation phase was started.
 
@@ -69,7 +69,7 @@ Tolga CANER
 **COMPLETED TASKS DURING MEETING**
 
 1. The requirements have been revised based on the lecture notes.
-2. The sequence diagrams of "create annotation" and "view annotation" were drawn and uploaded to git hub.
+2. The sequence diagrams of "create annotation" and "view annotation" were drawn and uploaded to github.
 3. The project plan was created.
 4. Use case diagram was updated.
 5. The personal log files were uploaded to git hub.
