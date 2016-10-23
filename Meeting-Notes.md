@@ -1,14 +1,5 @@
 ## Week 6 (24 Oct - 31 Oct)
 
-### Lecture Notes 
-1. There should be "filtering" in the requirements. For instance, if a user wants to see only question annotations, the user should be able to see.
-
-1. Filtering can be multi directional, such as filtering by motivation, date, user.
-
-1. As database technologies, [Pouch.db](https://pouchdb.com/guides/) or [couch.db](http://couchdb.apache.org/) can be used for the project. 
-
-1. There should be design details (target, body etc.) in the sequence diagrams. "Choosing target", "create body", "to show the targets as image" should be shown in the sequence diagrams.
-
 ### Meeting Notes 
 **Meeting Date:** 23/10/2016
 
