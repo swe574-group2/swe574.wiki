@@ -17,4 +17,5 @@ The content we use and the analyses rely on [these references](https://github.co
 
 We will be updating our project progress on our [meeting notes](https://github.com/swe574-group2/swe574/wiki/Meeting-Notes) page weekly.
 
+The technologies that we used can be seen on [Tutorials](https://github.com/swe574-group2/swe574/wiki/07.-Tutorials)
 
