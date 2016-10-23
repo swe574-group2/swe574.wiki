@@ -1,3 +1,45 @@
+## Week 6 (24 Oct - 31 Oct)
+
+### Lecture Notes 
+1. There should be "filtering" in the requirements. For instance, if a user wants to see only question annotations, the user should be able to see.
+
+1. Filtering can be multi directional, such as filtering by motivation, date, user.
+
+1. As database technologies, [Pouch.db](https://pouchdb.com/guides/) or [couch.db](http://couchdb.apache.org/) can be used for the project. 
+
+1. There should be design details (target, body etc.) in the sequence diagrams. "Choosing target", "create body", "to show the targets as image" should be shown in the sequence diagrams.
+
+### Meeting Notes 
+**Meeting Date:** 23/10/2016
+
+**Meeting Time:** 14:00 - 19:00
+
+**Meeting Place:** Boğazici University, Computer Engineering Building
+
+**Participants:** 
+                  
+                  
+Arda OFLUOĞLU
+ 
+Okan MENEVŞEOĞLU
+
+Şenol KANCA
+
+Şeyda KARADAĞ
+
+Taner YİĞİT
+
+Tolga CANER
+
+**COMPLETED TASKS DURING MEETING**
+
+1. The diagrams are updated.
+2. We completed the technological research and setup phase. we decided to write the codes with Intellij Idea 
+  [What is Intellij IDEA?](https://tr.wikipedia.org/wiki/IntelliJ_IDEA) 
+3. We were divided into 2 groups. First group's members are Okan, Tolga and Arda and they are responsible for back-end. The second group members are Şenoli Şeyda and Taner and they are responsible for front- end.
+
+***
+
 ## Week 5 (17 Oct - 23 Oct)
 
 ### Lecture Notes 
