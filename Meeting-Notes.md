@@ -66,7 +66,7 @@ Tolga CANER
 
 **COMPLETED TASKS DURING MEETING**
 
-1. "Create annotation" and "view annotation" sequence diagrams were updated based on the lecture on October 10th.
+1. "Create annotation" and "view annotation" sequence diagrams were updated based on the lecture on October 10th. [Dummy text to test annotiatoins]
 
 2. Class diagram and activity diagram were drawn.
 
