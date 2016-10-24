@@ -5,7 +5,7 @@
 
 **Meeting Time:** 14:00 - 19:00
 
-**Meeting Place:** Boğazici University, Computer Engineering Building
+**Meeting Place:** Boğaziçi University, Computer Engineering Building
 
 **Participants:** 
                   
@@ -25,9 +25,9 @@ Tolga CANER
 **COMPLETED TASKS DURING MEETING**
 
 1. The diagrams are updated.
-2. We completed the technological research and setup phase. we decided to write the codes with Intellij Idea 
-  [What is Intellij IDEA?](https://tr.wikipedia.org/wiki/IntelliJ_IDEA) 
-3. We were divided into 2 groups. First group's members are Okan, Tolga and Arda and they are responsible for back-end. The second group members are Şenoli Şeyda and Taner and they are responsible for front- end.
+2. We completed the technological research and setup phase. we decided to write the codes with IntelliJ Idea: 
+  [What is IntelliJ IDEA?](https://tr.wikipedia.org/wiki/IntelliJ_IDEA) 
+3. We were divided into 2 groups. First group's members are Okan, Tolga and Arda and they are responsible for back-end. The second group members are Şenol, Şeyda and Taner and they are responsible for front- end.
 
 ***
 
@@ -47,7 +47,7 @@ Tolga CANER
 
 **Meeting Time:** 14:00 - 19:00
 
-**Meeting Place:** Boğazici University, North Campus
+**Meeting Place:** Boğaziçi University, North Campus
 
 **Participants:** 
                   
@@ -66,7 +66,7 @@ Tolga CANER
 
 **COMPLETED TASKS DURING MEETING**
 
-1. "Create annotation" and "view annotation" sequence diagrams were updated based on the lecture on October 10th. [Dummy text to test annotiatoins]
+1. "Create annotation" and "view annotation" sequence diagrams were updated based on the lecture on October 10th. [Dummy text to test annotations]
 
 2. Class diagram and activity diagram were drawn.
 
@@ -82,7 +82,7 @@ Tolga CANER
 
 **Meeting Time:** 14:00 - 19:00
 
-**Meeting Place:** Boğazici University, North Campus
+**Meeting Place:** Boğaziçi University, North Campus
 
 **Participants:** 
                   
