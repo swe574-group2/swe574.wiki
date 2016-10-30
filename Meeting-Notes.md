@@ -1,3 +1,17 @@
+## Week 7 (01 Nov - 08 Nov)
+
+We met online and worked on the implementation of a prototype demonstrating basic text annotation.
+
+**COMPLETED TASKS DURING MEETING**
+
+1. Extended the Annotation model on both server and client sides by adding missing properties.
+2. Implemented web services for url and index based queries on the server.
+3. Added methods to the client for obtatining the count and annotation list from server.
+4. Bugfixes.
+5. Updated the project plan by adding sections for user guide, features, known bugs, and deployment.
+
+***
+
 ## Week 6 (24 Oct - 31 Oct)
 
 ### Meeting Notes 
