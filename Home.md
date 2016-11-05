@@ -19,3 +19,4 @@ We will be updating our project progress on our [meeting notes](https://github.c
 
 The technologies that we used can be seen on [Tutorials](https://github.com/swe574-group2/swe574/wiki/07.-Tutorials)
 
+Please visit https://github.com/swe574-group2/swe574/issues/47 for how-to information on the newest eureka micro-services.
