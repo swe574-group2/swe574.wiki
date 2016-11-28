@@ -1,3 +1,29 @@
+## Week 9 (21 Nov - 28 Nov)
+
+### Meeting Notes 
+
+**Meeting Date:** 20/11/2016
+
+**Meeting Time:** 15:00 - 19:00
+
+**Meeting Place:** Boğaziçi University, Computer Engineering Building
+
+**Participants:** 
+
+Şenol KANCA
+
+Şeyda KARADAĞ
+
+Taner YİĞİT
+
+
+**COMPLETED TASKS DURING MEETING**
+
+1. As front-end team we worked on login and registration page.
+2. we made the connection between server and our login/registration page.
+3. Taner worked on annotation grouping.
+***
+
 ## Week 7 (01 Nov - 08 Nov)
 
 We met online and worked on the implementation of a prototype demonstrating basic text annotation.
