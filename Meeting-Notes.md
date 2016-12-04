@@ -19,7 +19,7 @@ Taner YİĞİT
 
 1. We made directions between login page, registration page and manage annotation page
 2. we created manage page
-3. We made logout function.
+3. Taner made logout function.
 4. Our login session was closed when the user refresh page. Taner fixed this bug. Now, if the user does not log out, his session continues.
 ***
 
