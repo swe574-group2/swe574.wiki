@@ -1,3 +1,28 @@
+## Week 10 (29 Nov - 5 Dec)
+
+### Meeting Notes 
+
+**Meeting Date:** 04/12/2016
+
+**Meeting Time:** 12:00 - 19:00
+
+**Meeting Place:** Boğaziçi University, Computer Engineering Building
+
+**Participants:** 
+
+Şeyda KARADAĞ
+
+Taner YİĞİT
+
+
+**COMPLETED TASKS DURING MEETING**
+
+1. We made directions between login page, registration page and manage annotation page
+2. we created manage page
+3. We made logout function.
+4. Our login session was closed when the user refresh page. Taner fixed this bug. Now, if the user does not log out, his session continues.
+***
+
 ## Week 9 (21 Nov - 28 Nov)
 
 ### Meeting Notes 
