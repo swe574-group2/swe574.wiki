@@ -1,3 +1,35 @@
+## Week 11 (12 Dec - 18 Dec)
+
+### Meeting Notes 
+
+**Meeting Date:** 17/12/2016
+
+**Meeting Time:** 12:00 - 19:00
+
+**Meeting Place:** Boğaziçi University, Computer Engineering Building
+
+**Participants:** 
+
+Arda OFLUOĞLU
+ 
+Okan MENEVŞEOĞLU
+
+Şenol KANCA
+
+Şeyda KARADAĞ
+
+Tolga CANER
+
+**COMPLETED TASKS DURING MEETING**
+
+1. Web security annotation was added.
+2. Annotation elements create their own ids when being saved to db.
+3. Registration server return type was fixed. If there is already a user with that nickname, a special message is returned
+4. removed "/users/" from the authentication service end point was added.
+5. an endpoint for deleting an annotation by id was added.
+6. add method for post redirect was added. (fixed registration bug on client)
+
+
 ## Week 10 (29 Nov - 5 Dec)
 
 ### Meeting Notes 
@@ -21,7 +53,7 @@ Taner YİĞİT
 2. we created manage page
 3. Taner made logout function.
 4. Our login session was closed when the user refresh page. Taner fixed this bug. Now, if the user does not log out, his session continues.
-***
+
 
 ## Week 9 (21 Nov - 28 Nov)
 
