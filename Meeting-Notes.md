@@ -1,3 +1,32 @@
+## Week 12 (19 Dec - 24 Dec)
+
+### Meeting Notes 
+
+**Meeting Date:** 24/12/2016
+
+**Meeting Time:** 12:00 - 19:00
+
+**Meeting Place:** Boğaziçi University, Computer Engineering Building
+
+**Participants:** 
+
+Arda OFLUOĞLU
+ 
+Okan MENEVŞEOĞLU
+
+Şenol KANCA
+
+Şeyda KARADAĞ
+
+Tolga CANER
+
+Taner YİĞİT
+
+**COMPLETED TASKS DURING MEETING**
+
+1. Test Cases were written and all cases were tested.
+2. The project report was completed and uploaded to github repository.
+
 ## Week 11 (12 Dec - 18 Dec)
 
 ### Meeting Notes 
